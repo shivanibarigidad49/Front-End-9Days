@@ -1,0 +1,34 @@
+.main-card {
+  text-align: center;
+}
+.main-heading {
+  display: flex;
+  justify-content: space-between;
+  background-color: plum;
+}
+.img-style {
+  height: 20vh;
+}
+
+.main-heading2 {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+}
+.main-card3 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.main-card4 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.main-heading4{
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+}

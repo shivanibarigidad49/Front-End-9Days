@@ -1,0 +1,49 @@
+.main-heading{
+    display: flex;
+    justify-content: space-between;
+    background-color:grey;
+}
+
+    
+
+
+.main-card2{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    padding-top: 40px;
+    justify-content: space-between;
+    color: aliceblue;
+    gap: 30px;
+   
+}
+.img-style{
+    height: 150px;
+    width: 150px;    
+}
+.main-heading2{
+   color:#000;
+   display: flex;
+    flex-direction: row;
+     justify-content: space-between;
+     
+
+}
+.button-style{
+    color: #fff;
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+.image-style2{
+
+    height: 30vh;
+    display: flex;
+     border: none;
+      border-radius: 5px;
+      justify-content: space-between;
+    align-items: end;
+
+
+}

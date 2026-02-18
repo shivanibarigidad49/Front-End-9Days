@@ -1,0 +1,120 @@
+ .main-header{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+.location-button{
+  margin-top: 25px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  font-weight: bold;
+}
+.location-para{
+  margin-top: 30px;
+}
+.kfc-logo-name{
+  color: red;
+  font-size: 40px;
+  font-weight: bold;
+  
+}
+.logo-details{
+  display: flex;
+  gap: 40px;
+}
+.menu-name{
+  margin-top: 40px;
+}
+.deals-name{
+  margin-top: 40px;
+}
+.logo-end-info{
+  display: flex;
+  gap: 30px;
+}
+.Navbar{
+  display: flex;
+  gap: 30px;
+  justify-content: space-around;
+  height: 80px;
+}
+.hr-style{
+  margin-top: 20px;
+}
+.signin-text{
+  margin-top: 30px;
+}
+.Dine-in-card{
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+}
+.ordering-button{
+  margin-top: 10px;
+  background-color: red;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  margin-left: 10px;
+}
+.pickup-text{
+  font-weight: bold;
+}
+.card-1{
+  height: 60vh;
+  width: 40vw;
+  background-color: antiquewhite;
+  text-align: center;
+}
+.kfc-chicken{
+  height: 40vh;
+  width: 40vw; 
+}
+.card-right{
+  height: 30vh;
+  width: 20vw;
+  background-color: antiquewhite;
+  text-align: center;
+}
+.gold-addition{
+  height: 20vh;
+  width: 20vw;
+}
+.row-wise-cards{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.main-card-1{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.part-2-style{
+  margin-top: 50px;
+}
+.child-1{
+  display: flex;
+  flex-direction: column;
+}
+.part-5-right{
+  background-color: rgb(60, 120, 173);
+  width: 60vw;
+  height: 30vh;
+  text-align: center;
+}
+.footer{
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 40px;
+}

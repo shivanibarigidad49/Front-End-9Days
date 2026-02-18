@@ -1,0 +1,48 @@
+.main-heading{
+    background-image: url("https://i.pinimg.com/736x/26/42/d6/2642d6d5a4b57e1820d3e917245fa42f.jpg");
+    height: 100vh;
+    background-size: cover;
+
+
+}
+.Todolist{
+    background-color: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+.main-card{
+        justify-content: center;
+    align-items: center;
+    text-align: center;
+     background-color: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.button-style{
+    height: 20vh;
+    width: 30vw;
+    text-align: center;
+    background-color: rgb(185, 122, 59);
+    border-radius: 5px;
+    padding: 30px;
+    border: none;
+
+}
+    .box2{
+         text-align: center;
+    }
+    
+    .button-style{
+         text-align: center;
+         justify-content: center;
+         align-items: center;
+    }
+    
